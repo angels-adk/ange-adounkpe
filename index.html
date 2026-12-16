@@ -144,17 +144,33 @@
   </tbody>
 </table>
 
-<p>
-  C1 Gérer le patrimoine informatique ; C2 Répondre aux incidents et aux demandes
-  d’assistance et d’évolution ; C3 Développer la présence en ligne de l’organisation ;
-  C4 Travailler en mode projet ; C5 Mettre à disposition des utilisateurs un service
-  informatique ; C6 Organiser son développement professionnel.
-</p>
+<div class="competences">
+  <div class="competence"><strong>C1</strong><br>Gérer le patrimoine informatique</div>
+  <div class="competence"><strong>C2</strong><br>Répondre aux incidents et aux demandes d’assistance et d’évolution</div>
+  <div class="competence"><strong>C3</strong><br>Développer la présence en ligne de l’organisation</div>
+  <div class="competence"><strong>C4</strong><br>Travailler en mode projet</div>
+  <div class="competence"><strong>C5</strong><br>Mettre à disposition des utilisateurs un service informatique</div>
+  <div class="competence"><strong>C6</strong><br>Organiser son développement professionnel</div>
+</div>
 
+<style>
+  .competences {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 16px;
+  }
+
+  .competence {
+    border: 1px solid #ccc;
+    padding: 12px;
+    border-radius: 5px;
+  }
+</style>
 <p>* Pour C2, le lien avec le TP2 est indirect : le TP ne décrit pas une demande
 d’assistance.</p>
       <table>
-        
+
       <!-- Une fiche par réalisation : copiez ce bloc autant de fois que nécessaire -->
       <article class="carte">
         <h3>Réalisation 1 : Vérification de l’intégrité d’une ressource informatique</h3>

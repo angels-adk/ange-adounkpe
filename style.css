@@ -109,3 +109,35 @@ width: 180px;
 height: 180px;
 border-radius: .8rem;
 }
+
+/* ===== Gestion des compétences E5 ===== */
+
+.competences {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.competence {
+    border: 1px solid #ccc;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+/* ===== Navigation entre les onglets ===== */
+
+.onglet {
+    display: none;
+}
+
+.onglet.active {
+    display: block;
+}
+
+/* ===== Bouton actif du menu ===== */
+
+.lien-menu.actif {
+    background: var(--couleur-accent);
+    color: white;
+}
